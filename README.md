@@ -39,11 +39,6 @@
 - **Modded Exes** — exe игры с оверлеем ImGui, на нем работает интерфейс студии ([themrdemonized/xray-monolith](https://github.com/themrdemonized/xray-monolith)). **Они уже в комплекте**: если их нет, установщик поставит их сам.
 - Около 2 ГБ свободного места на диске с Anomaly (студия — около 0,8 ГБ, Modded Exes — около 0,2 ГБ).
 
-### Рендер
-
-- **DX11** — все работает, в том числе глубина резкости (DOF) камеры студии. Рекомендуется.
-- **DX9 и DX8** — студия, молнии и вспышки работают; глубины резкости камеры и угасания частиц у объектива нет.
-
 ### Чем отличается от версии для GAMMA
 
 В версии для Anomaly только файлы самой Anomaly: персонажи, оружие, мутанты, анимации, звуки — ванильные. Реквизит с уровней вырезан заново из ванильных карт. Миниатюры в браузере есть не у всего реквизита.
@@ -140,11 +135,6 @@ This is a beta (1.02b).
 - **S.T.A.L.K.E.R. Anomaly 1.5.3** with no extra mods on top. It has not been tested with other mods.
 - **Modded Exes** — the game exes with the ImGui overlay the studio interface runs on ([themrdemonized/xray-monolith](https://github.com/themrdemonized/xray-monolith)). **They come with the package**: if they are missing, the installer puts them in.
 - About 2 GB free on the Anomaly drive (the studio is about 0.8 GB, Modded Exes about 0.2 GB).
-
-### Renderer
-
-- **DX11** — everything works, including the studio camera depth of field (DOF). Recommended.
-- **DX9 and DX8** — the studio, lightning and flashes work; there is no camera depth of field and no particle fade at the lens.
 
 ### How it differs from the GAMMA version
 
