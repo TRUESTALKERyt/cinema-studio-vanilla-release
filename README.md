@@ -1,4 +1,4 @@
-# S.T.A.L.K.E.R. Cinema Studio 1.02b — Vanilla Anomaly
+# S.T.A.L.K.E.R. Cinema Studio 1.03b — Vanilla Anomaly
 
 **Русский** · [English](#english)
 
@@ -22,11 +22,11 @@
 
 Это версия для **чистой S.T.A.L.K.E.R. Anomaly 1.5.3**. Версия для G.A.M.M.A. — в отдельном репозитории: [cinema-studio-release](https://github.com/TRUESTALKERyt/cinema-studio-release).
 
-Это бета (1.02b).
+Это бета (1.03b).
 
 ## Скачать
 
-[Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-vanilla-release/releases/latest): файл **CinemaStudio-1.02b-Anomaly-Installer.zip**.
+[Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-vanilla-release/releases/latest): файл **CinemaStudio-1.03b-Anomaly-Installer.zip**.
 
 ## Руководство
 
@@ -64,7 +64,7 @@
 
 ### Вручную
 
-В комплекте два архива. **ModdedExes.zip** (папки `bin` и `gamedata`) — если Modded Exes у вас еще нет, распакуйте его в корень Anomaly (рядом с `bin` и `db`) с заменой. **CinemaStudio-1.02b-Anomaly.zip** (одна папка `gamedata`) — распакуйте туда же с заменой. Если до этого стояла другая версия студии, удалите папку `Anomaly\appdata\shaders_cache`: игра пересоберет шейдеры при запуске.
+В комплекте два архива. **ModdedExes.zip** (папки `bin` и `gamedata`) — если Modded Exes у вас еще нет, распакуйте его в корень Anomaly (рядом с `bin` и `db`) с заменой. **CinemaStudio-1.03b-Anomaly.zip** (одна папка `gamedata`) — распакуйте туда же с заменой. Если до этого стояла другая версия студии, удалите папку `Anomaly\appdata\shaders_cache`: игра пересоберет шейдеры при запуске.
 
 ## Как открыть студию
 
@@ -108,7 +108,7 @@
 
 Запустите **«Установить Киностудию.cmd»** и нажмите **«Удалить»**. Файлы студии удаляются по списку установки, чужие файлы возвращаются из резервной копии, кэш шейдеров студии очищается. Если Modded Exes ставил установщик, они тоже удаляются, и возвращаются родные exe игры. Ваши сцены остаются, если не отметить «при удалении стереть и мои сцены».
 
-Если ставили вручную — удалите из `Anomaly\gamedata` файлы студии (их пути есть в архиве `CinemaStudio-1.02b-Anomaly.zip`) и папку `Anomaly\appdata\shaders_cache`.
+Если ставили вручную — удалите из `Anomaly\gamedata` файлы студии (их пути есть в архиве `CinemaStudio-1.03b-Anomaly.zip`) и папку `Anomaly\appdata\shaders_cache`.
 
 ---
 
@@ -119,11 +119,11 @@ Cinema Studio is a filmmaking mod for S.T.A.L.K.E.R.: shoot films right inside t
 
 This is the version for **clean S.T.A.L.K.E.R. Anomaly 1.5.3**. The G.A.M.M.A. version lives in its own repository: [cinema-studio-release](https://github.com/TRUESTALKERyt/cinema-studio-release).
 
-This is a beta (1.02b).
+This is a beta (1.03b).
 
 ## Download
 
-[Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-vanilla-release/releases/latest): **CinemaStudio-1.02b-Anomaly-Installer.zip**.
+[Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-vanilla-release/releases/latest): **CinemaStudio-1.03b-Anomaly-Installer.zip**.
 
 ## User guide
 
@@ -161,7 +161,7 @@ The list of installed files is `Anomaly\cinema_studio_install\files.txt`. Instal
 
 ### By hand
 
-The package has two archives. **ModdedExes.zip** (`bin` and `gamedata` folders) — if you don't have Modded Exes yet, unpack it into the Anomaly folder (next to `bin` and `db`) with replace. **CinemaStudio-1.02b-Anomaly.zip** (a single `gamedata` folder) — unpack it there too, with replace. If another studio version was installed before, delete `Anomaly\appdata\shaders_cache`: the game rebuilds the shaders on start.
+The package has two archives. **ModdedExes.zip** (`bin` and `gamedata` folders) — if you don't have Modded Exes yet, unpack it into the Anomaly folder (next to `bin` and `db`) with replace. **CinemaStudio-1.03b-Anomaly.zip** (a single `gamedata` folder) — unpack it there too, with replace. If another studio version was installed before, delete `Anomaly\appdata\shaders_cache`: the game rebuilds the shaders on start.
 
 ## Opening the studio
 
@@ -205,7 +205,7 @@ Send these files together with what you were doing when it broke.
 
 Run **«Install Cinema Studio.cmd»** and press **«Remove»**. The studio files are removed by the install list, other mods' files come back from the backup, the studio shader cache is cleared. If the installer put in Modded Exes, they are removed too and the stock game exes come back. Your scenes stay unless you tick «also erase my scenes on remove».
 
-If you installed by hand, delete the studio files from `Anomaly\gamedata` (their paths are in `CinemaStudio-1.02b-Anomaly.zip`) and the `Anomaly\appdata\shaders_cache` folder.
+If you installed by hand, delete the studio files from `Anomaly\gamedata` (their paths are in `CinemaStudio-1.03b-Anomaly.zip`) and the `Anomaly\appdata\shaders_cache` folder.
 
 ---
 
