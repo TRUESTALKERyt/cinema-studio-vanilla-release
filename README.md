@@ -96,6 +96,10 @@
 | Ctrl+B | Запечь сцену |
 | Shift+F1 | Спрятать панели |
 
+## Совместимость с модами
+
+Киностудия разрабатывается для ванильной S.T.A.L.K.E.R. Anomaly 1.5.3 и затем адаптируется под конкретные готовые сборки (сейчас это G.A.M.M.A.). Вместе с другими модами и аддонами она не проверяется. Если у вас свой набор аддонов, особенно кооп-моды или моды, которые меняют спавн NPC, студия может работать неправильно. Такие случаи мы смотрим, но исправление для любой комбинации модов не обещаем.
+
 ## Если что-то сломалось
 
 Лог студии — `Anomaly\appdata\cinema_studio.log`. Он начинается заново при каждом запуске, три прошлых лежат рядом: `cinema_studio.1.log` (предыдущий), `cinema_studio.2.log`, `cinema_studio.3.log`. Если игра вылетела и вы ее перезапустили, лог упавшего запуска — `cinema_studio.1.log`.
@@ -192,6 +196,10 @@ Scenes are stored in `Anomaly\appdata\cinema`.
 | Ctrl+S | Save the scene |
 | Ctrl+B | Bake the scene |
 | Shift+F1 | Hide the panels |
+
+## Compatibility with mods
+
+Cinema Studio is developed for vanilla S.T.A.L.K.E.R. Anomaly 1.5.3 and then adapted to specific ready-made modpacks (right now G.A.M.M.A.). It is not tested together with other mods and addons. With your own set of addons, especially co-op mods or mods that change NPC spawning, the studio may not work correctly. We do look into such cases, but we can't promise a fix for every mod combination.
 
 ## If something breaks
 
